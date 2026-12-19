@@ -1,0 +1,21 @@
+{
+  "title": "示例：三角函数定义域两题",
+  "output": "sample_worksheet.pdf",
+  "sections": [
+    {
+      "type": "题型一、三角函数的定义域",
+      "items": [
+        {
+          "title": "1.",
+          "body": "设 0 ≤ x ≤ 2π，使 sin x ≥ 1/2 且 cos x &lt; √2/2 同时成立的 x 取值范围是 ______。",
+          "space_cm": 9
+        },
+        {
+          "title": "2.",
+          "body": "函数 y = 2 tan(2x + π/3) 的定义域为 ______。",
+          "space_cm": 9
+        }
+      ]
+    }
+  ]
+}
